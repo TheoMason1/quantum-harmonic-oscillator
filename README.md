@@ -1,7 +1,14 @@
-# quantum harmonic oscillator
+# Quantum Harmonic Oscillator and Anharmonic Potentials
+This project models one-dimensional quantum oscillators in Python using Jupyter notebooks. The notebooks combine numerical simulations with explanations of the underlying equations and theory.
 
-This project aims to simulate the quantum harmonic oscillator in Python.
-For this I will use Jupyter notebooks, allowing me to explain the equations and theory.
-I plan to start by plotting stationary-state wavefunctions and probability densities.
-Later, I may explore how superpositions change with time.
-Status: setting up the project.
+Current work
+Model stationary states of the quantum harmonic oscillator.
+Compare numerical solutions with analytical harmonic-oscillator results.
+Plot wavefunctions, probability densities, and energy eigenvalues.
+Investigate convergence with numerical grid resolution.
+Next steps
+The project will now extend to anharmonic potentials. This will allow the energy-level structure and eigenstates to be compared with the harmonic case, particularly the loss of equally spaced energy levels.
+
+A longer-term aim is to use the two lowest energy eigenstates as an effective qubit model, then investigate how anharmonicity can help isolate this two-level subspace. Possible later extensions include driven dynamics and time evolution of superposition states.
+
+Status: Harmonic-oscillator model validated; beginning investigation of anharmonic potentials.
